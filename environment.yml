@@ -1,0 +1,34 @@
+name: plant-disease
+
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+
+dependencies:
+  # Core
+  - python=3.10
+
+  # Scientific stack
+  - numpy
+  - pillow
+  - scikit-learn
+  - matplotlib
+
+  # Progress bar for training
+  - tqdm
+
+  # GPU-enabled PyTorch using CUDA 11.x (safe for your MX150 + driver)
+  - pytorch
+  - torchvision
+  - pytorch-cuda=11.8
+
+  # (optional) TensorFlow CPU (kept if you still want to use TF for anything)
+  - tensorflow
+
+  # Pip-only packages
+  - pip
+  - pip:
+      - streamlit
+      - timm
