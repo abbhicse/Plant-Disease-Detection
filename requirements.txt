@@ -1,0 +1,9 @@
+streamlit
+torch
+torchvision
+tensorflow
+timm
+numpy
+Pillow
+scikit-learn
+matplotlib
